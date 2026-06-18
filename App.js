@@ -34,6 +34,16 @@ export default function App() {
           component={SettingsScreen} 
           options={{ title: 'Ajustes' }}
         />
+        <Tab.Screen 
+          name="Home" 
+          component={HomeScreen} 
+          options={{ title: 'Inicio' }}
+        />
+        <Tab.Screen 
+          name="Home" 
+          component={HomeScreen} 
+          options={{ title: 'Inicio' }}
+        />
       </Tab.Navigator>
       <StatusBar style="auto" />
     </NavigationContainer>
